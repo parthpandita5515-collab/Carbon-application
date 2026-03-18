@@ -27,7 +27,7 @@ public class UiController {
     public String postData1(@ModelAttribute EnergyUsage energyUsage,Model model){
 
         EnergyUsage energyUsage1 = new EnergyUsage();
-        Double predictedCarbon = mlservice.callUrl(energyUsage.getElectricityKwh());
+        Double predictedCarbon = mlservice.callUrl(energyUsage.getElectricityKwh(),energyUsage.getPetrolLiters(),energyUsage.getWastage());
         Double carbonFootprints =  energyService.calculate(energyUsage.getElectricityKwh(), energyUsage.getPetrolLiters(), energyUsage.getWastage() ,energyUsage.getCarbonFootprints());
 
         energyUsage1.setElectricityKwh(energyUsage.getElectricityKwh());

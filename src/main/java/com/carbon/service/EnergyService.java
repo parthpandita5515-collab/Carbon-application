@@ -9,6 +9,6 @@ public class EnergyService {
         Double current= electricity*.92;
         Double petro=petrol*.52;
         Double wast=wastage*.10;
-        return  carbon = current+petro+wast;
+        return carbon = current+petro+wast;
     }
 }

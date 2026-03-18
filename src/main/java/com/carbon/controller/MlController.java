@@ -11,7 +11,7 @@ public class MlController {
     @Autowired
     Mlservice mlservice;
     @GetMapping("/carbon")
-    public void getcarbon(@RequestParam Double electricity) {
-        mlservice.callUrl(electricity);
+    public void getcarbon(@RequestParam Double electricity , @RequestParam Double petrol ,@RequestParam Double wastage) {
+        mlservice.callUrl(electricity,petrol,wastage);
     }
 }
